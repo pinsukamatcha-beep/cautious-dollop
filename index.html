@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dirgahayu RI ke-81 | SMK Negeri 1 Adiwerna</title>
+<meta name="description" content="Merayakan HUT Kemerdekaan Republik Indonesia ke-81 bersama SMK Negeri 1 Adiwerna — jelajahi keindahan Nusantara, budaya daerah, kuis kemerdekaan, dan hitung mundur menuju HUT RI ke-82.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='50' fill='%23C8102E'/%3E%3Crect y='50' width='100' height='50' fill='%23FFFDF7'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ===== Batik Kawung SVG sprite (dipakai berulang sebagai signature pattern) ===== -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <pattern id="kawungPattern" patternUnits="userSpaceOnUse" width="42" height="42" patternTransform="scale(1)">
+      <circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="31.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="10.5" cy="31.5" r="7" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="31.5" cy="31.5" r="7" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="21" cy="21" r="7" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="0" cy="0" r="7" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="42" cy="0" r="7" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="0" cy="42" r="7" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="42" cy="42" r="7" fill="none" stroke="currentColor" stroke-width="1"/>
+    </pattern>
+  </defs>
+</svg>
+
+<!-- Loading veil -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-emblem">
+    <span>81</span>
+  </div>
+  <p>Menyiapkan semarak kemerdekaan…</p>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#beranda" class="brand">
+      <span class="brand-badge">81</span>
+      <span class="brand-text">SMKN 1 Adiwerna<em>Dirgahayu Indonesia</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#beranda" class="nav-link active">Beranda</a>
+      <a href="#countdown" class="nav-link">Countdown</a>
+      <a href="#nusantara" class="nav-link">Galeri Nusantara</a>
+      <a href="#budaya" class="nav-link">Budaya</a><a href="#explore" class="nav-link">Explore</a><a href="#twibbon" class="nav-link">Twibbon</a>
+      <a href="#kuis" class="nav-link">Kuis Merdeka</a>
+      <a href="#sekolah" class="nav-link">Sekolah</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-progress" id="navProgress"></div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="beranda">
+  <div class="hero-flagwave" aria-hidden="true">
+    <div class="wave wave-red"></div>
+    <div class="wave wave-white"></div>
+  </div>
+  <div class="hero-kawung" aria-hidden="true"><svg width="100%" height="100%"><rect width="100%" height="100%" fill="url(#kawungPattern)"/></svg></div>
+
+  <div class="hero-inner">
+    <p class="eyebrow reveal-up">SMK Negeri 1 Adiwerna &middot; 17 Agustus 2026</p>
+    <h1 class="hero-title reveal-up">
+      <span class="hero-number" id="heroNumber">81</span>
+      <span class="hero-words">Tahun<br>Indonesia<br><em>Merdeka</em></span>
+    </h1>
+    <p class="hero-sub reveal-up">Dari Sabang sampai Merauke, satu semangat yang sama: <strong>Bhinneka Tunggal Ika</strong>. Yuk jelajahi keindahan negeri, kenali budaya nusantara, dan uji wawasan kemerdekaanmu.</p>
+    <div class="hero-cta reveal-up">
+      <a href="#countdown" class="btn btn-primary">Lihat Countdown HUT RI ke-82</a>
+      <a href="#kuis" class="btn btn-ghost">Mulai Kuis Merdeka</a>
+    </div>
+    <div class="hero-stats reveal-up">
+      <div><strong>17.508+</strong><span>Pulau Nusantara</span></div>
+      <div><strong>38</strong><span>Provinsi</span></div>
+      <div><strong>1.300+</strong><span>Suku Bangsa</span></div>
+      <div><strong>718</strong><span>Bahasa Daerah</span></div>
+    </div>
+  </div>
+  <a href="#countdown" class="scroll-cue" aria-label="Gulir ke bawah"><span></span></a>
+</section>
+
+<!-- ===== COUNTDOWN ===== -->
+<section class="section countdown-section" id="countdown">
+  <div class="section-head reveal-up">
+    <p class="eyebrow">Detik demi detik</p>
+    <h2>Hitung Mundur Menuju <span class="accent">HUT RI ke-82</span></h2>
+    <p class="section-desc">17 Agustus setiap tahun adalah panggilan untuk terus menjaga api kemerdekaan tetap menyala.</p>
+  </div>
+
+  <div class="countdown-grid reveal-up" id="countdownGrid">
+    <div class="cd-card"><span class="cd-value" id="cdHari">00</span><span class="cd-label">Hari</span></div>
+    <div class="cd-card"><span class="cd-value" id="cdJam">00</span><span class="cd-label">Jam</span></div>
+    <div class="cd-card"><span class="cd-value" id="cdMenit">00</span><span class="cd-label">Menit</span></div>
+    <div class="cd-card"><span class="cd-value" id="cdDetik">00</span><span class="cd-label">Detik</span></div>
+  </div>
+  <p class="countdown-note reveal-up" id="countdownNote">Menghitung waktu menuju 17 Agustus…</p>
+
+  <div class="milestone-bar reveal-up">
+    <div class="milestone-track"><div class="milestone-fill" id="milestoneFill"></div></div>
+    <div class="milestone-labels">
+      <span>HUT RI ke-81<br><small id="lastAnniv">17 Agu 2026</small></span>
+      <span>HUT RI ke-82<br><small id="nextAnniv">17 Agu 2027</small></span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALERI NUSANTARA ===== -->
+<section class="section gallery-section" id="nusantara">
+  <div class="section-head reveal-up">
+    <p class="eyebrow">Keajaiban dari Sabang sampai Merauke</p>
+    <h2>Galeri <span class="accent">Nusantara</span> Mendunia</h2>
+    <p class="section-desc">Enam keajaiban Indonesia yang membuat dunia berdecak kagum. Klik kartu untuk melihat lebih dekat.</p>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid">
+    <!-- diisi oleh JavaScript -->
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+  <figure>
+    <img id="lightboxImg" src="" alt="">
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+</div>
+
+<!-- ===== BUDAYA NUSANTARA ===== -->
+<section class="section budaya-section" id="budaya">
+  <div class="section-head reveal-up">
+    <p class="eyebrow">Satu Nusa, Seribu Budaya</p>
+    <h2>Jelajah <span class="accent">Budaya</span> Daerah</h2>
+    <p class="section-desc">Pilih wilayah untuk menemukan rumah adat, tarian, alat musik, dan kuliner khasnya.</p>
+  </div>
+
+  <div class="region-tabs" id="regionTabs" role="tablist" aria-label="Pilih wilayah budaya"></div>
+
+  <div class="region-panel" id="regionPanel">
+    <!-- diisi oleh JavaScript -->
+  </div>
+</section>
+
+<!-- ===== KUIS MERDEKA ===== -->
+<section class="section quiz-section" id="kuis">
+  <div class="section-head reveal-up">
+    <p class="eyebrow">Uji wawasanmu</p>
+    <h2>Kuis <span class="accent">Merdeka</span></h2>
+    <p class="section-desc">10 soal seputar sejarah dan seluk-beluk kemerdekaan Indonesia. Skor terbaikmu akan tersimpan di perangkat ini.</p>
+  </div>
+
+  <div class="quiz-card" id="quizCard">
+
+    <!-- Layar mulai -->
+    <div class="quiz-view" id="quizStart">
+      <div class="quiz-start-badge">🇮🇩</div>
+      <h3>Siap menguji wawasan kemerdekaanmu?</h3>
+      <p>10 pertanyaan &middot; pilihan ganda &middot; sekitar 3 menit</p>
+      <p class="quiz-best">Skor terbaikmu: <strong id="bestScoreText">Belum ada</strong></p>
+      <button class="btn btn-primary" id="startQuizBtn">Mulai Kuis</button>
+    </div>
+
+    <!-- Layar soal -->
+    <div class="quiz-view hidden" id="quizPlay">
+      <div class="quiz-topbar">
+        <div class="quiz-progress-track"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+        <span class="quiz-progress-text" id="quizProgressText">Soal 1/10</span>
+        <span class="quiz-score-live">Skor: <strong id="quizScoreLive">0</strong></span>
+      </div>
+      <h3 class="quiz-question" id="quizQuestion"></h3>
+      <div class="quiz-options" id="quizOptions"></div>
+      <p class="quiz-feedback" id="quizFeedback"></p>
+      <button class="btn btn-primary quiz-next-btn hidden" id="quizNextBtn">Lanjut</button>
+    </div>
+
+    <!-- Layar hasil -->
+    <div class="quiz-view hidden" id="quizResult">
+      <div class="quiz-result-ring" id="quizResultRing">
+        <span id="quizResultScore">0/10</span>
+      </div>
+      <h3 id="quizResultTitle">Kerja bagus!</h3>
+      <p id="quizResultDesc">Terus pupuk semangat kebangsaanmu.</p>
+      <div class="quiz-result-actions">
+        <button class="btn btn-primary" id="retryQuizBtn">Coba Lagi</button>
+        <button class="btn btn-ghost" id="shareScoreBtn">Salin Hasil</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===== INTERAKTIF INDONESIA ===== -->
+<section class="section interactive-section" id="explore">
+  <div class="section-head reveal-up"><p class="eyebrow">Klik & Jelajahi</p><h2>Peta <span class="accent">Interaktif Indonesia</span></h2><p class="section-desc">Pilih wilayah untuk melihat kekayaan budaya Nusantara.</p></div>
+  <div class="map-wrap reveal-up">
+    <div class="indo-map" id="indoMap" aria-label="Peta interaktif Indonesia">
+      <button data-region="sumatera" class="island i-sumatera">SUMATERA</button><button data-region="jawa" class="island i-jawa">JAWA</button><button data-region="kalimantan" class="island i-kalimantan">KALIMANTAN</button><button data-region="sulawesi" class="island i-sulawesi">SULAWESI</button><button data-region="bali-nusra" class="island i-nusra">BALI & NUSRA</button><button data-region="maluku-papua" class="island i-maluku">MALUKU & PAPUA</button>
+    </div>
+    <article class="map-info" id="mapInfo"><h3>Pilih sebuah wilayah</h3><p>Setiap pulau menyimpan cerita, tradisi, dan cita rasa yang berbeda.</p></article>
+  </div>
+</section>
+
+<section class="section twibbon-section" id="twibbon">
+ <div class="section-head reveal-up"><p class="eyebrow">Abadikan Semangatmu</p><h2>Generator <span class="accent">Twibbon 81</span></h2><p class="section-desc">Unggah foto, atur posisi, lalu simpan twibbon HUT RI ke-81 versimu.</p></div>
+ <div class="twibbon-card reveal-up"><div class="twibbon-stage"><canvas id="twibbonCanvas" width="900" height="900"></canvas></div><div class="twibbon-controls"><label class="file-label">📸 Pilih Foto<input type="file" id="photoInput" accept="image/*"></label><label>Zoom <input type="range" id="photoZoom" min="0.5" max="2.5" step="0.01" value="1"></label><label>Geser X <input type="range" id="photoX" min="-300" max="300" value="0"></label><label>Geser Y <input type="range" id="photoY" min="-300" max="300" value="0"></label><button class="btn btn-primary" id="downloadTwibbon">Simpan Twibbon</button><small>Foto diproses di browser perangkatmu.</small></div></div>
+</section>
+
+<section class="section wishes-section" id="wishes"><div class="section-head reveal-up"><p class="eyebrow">Suara Pelajar</p><h2>Wall of <span class="accent">Wishes</span></h2><p class="section-desc">Tulis harapan singkatmu untuk Indonesia.</p></div><form class="wish-form reveal-up" id="wishForm"><input id="wishName" maxlength="30" placeholder="Nama panggilan"><textarea id="wishText" maxlength="180" required placeholder="Harapanku untuk Indonesia..."></textarea><button class="btn btn-primary">Kirim Harapan 🇮🇩</button></form><div class="wish-grid" id="wishGrid"></div></section>
+
+<section class="section playground-section" id="playground"><div class="section-head reveal-up"><p class="eyebrow">Merdeka Playground</p><h2>Mini Game <span class="accent">Tangkap Bendera</span></h2><p class="section-desc">Tangkap sebanyak mungkin bendera dalam 20 detik.</p></div><div class="game-card reveal-up"><div class="game-top"><strong>Skor: <span id="gameScore">0</span></strong><strong>Waktu: <span id="gameTime">20</span>s</strong><button class="btn btn-primary" id="startGame">Mulai Game</button></div><div class="game-field" id="gameField"><span class="game-hint">Tekan “Mulai Game”!</span></div></div></section>
+
+<section class="section leaderboard-section" id="leaderboard"><div class="section-head reveal-up"><p class="eyebrow">Papan Kehormatan</p><h2>Quiz <span class="accent">Leaderboard</span></h2><p class="section-desc">Ranking terbaik dari perangkat ini, dengan opsi sinkronisasi API Flask.</p></div><div class="leaderboard-card reveal-up"><ol id="leaderboardList"></ol></div></section>
+
+<section class="section timeline-section" id="timeline"><div class="section-head reveal-up"><p class="eyebrow">Jejak Perjuangan</p><h2>Timeline <span class="accent">Kemerdekaan</span></h2></div><div class="timeline" id="timelineTrack"><article><b>1908</b><h3>Kebangkitan Nasional</h3><p>Awal tumbuhnya kesadaran kebangsaan modern.</p></article><article><b>1928</b><h3>Sumpah Pemuda</h3><p>Satu tanah air, satu bangsa, satu bahasa.</p></article><article><b>1945</b><h3>Proklamasi</h3><p>Indonesia menyatakan kemerdekaannya pada 17 Agustus.</p></article><article><b>1949</b><h3>Pengakuan Kedaulatan</h3><p>Perjalanan mempertahankan kemerdekaan memasuki babak baru.</p></article><article><b>2026</b><h3>HUT RI ke-81</h3><p>Generasi muda melanjutkan semangat perjuangan melalui karya.</p></article></div></section>
+<button class="music-btn" id="musicBtn" aria-pressed="false">♫ Musik: OFF</button>
+
+<!-- ===== SEKOLAH / ACARA ===== -->
+<section class="section sekolah-section" id="sekolah">
+  <div class="sekolah-inner">
+    <div class="sekolah-text reveal-up">
+      <p class="eyebrow">SMK Negeri 1 Adiwerna, Kabupaten Tegal</p>
+      <h2>Semarak <span class="accent">HUT RI ke-81</span> di Sekolah Kami</h2>
+      <p>Seluruh warga SMK Negeri 1 Adiwerna — guru, staf, dan siswa dari setiap jurusan — bersatu merayakan Hari Kemerdekaan lewat upacara bendera, lomba tradisional, pentas seni budaya, hingga karnaval kebangsaan.</p>
+      <ul class="sekolah-list" id="sekolahList"></ul>
+    </div>
+    <div class="sekolah-visual reveal-up" aria-hidden="true">
+      <div class="sekolah-badge">
+        <span class="sekolah-badge-num">81</span>
+        <span>TAHUN<br>INDONESIA<br>MERDEKA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-badge">81</span>
+      <div>
+        <strong>SMK Negeri 1 Adiwerna</strong>
+        <p>Merdeka Belajar, Merdeka Berkarya</p>
+      </div>
+    </div>
+    <p class="footer-quote">&ldquo;Bangsa yang besar adalah bangsa yang menghormati jasa para pahlawannya.&rdquo; &mdash; Ir. Soekarno</p>
+    <p class="footer-copy">Dibuat dengan semangat kebangsaan &middot; Dirgahayu Republik Indonesia 🇮🇩</p>
+  </div>
+</footer>
+
+<!-- Fireworks canvas untuk perayaan -->
+<canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
